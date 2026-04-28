@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 from sklearn import metrics 
 import warnings
+import os 
 import joblib
 warnings.filterwarnings('ignore')
 from feature import FeatureExtraction
@@ -36,4 +37,4 @@ def index():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
